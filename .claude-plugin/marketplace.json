@@ -1,0 +1,17 @@
+{
+  "name": "seb-plugins",
+  "owner": {
+    "name": "Seb"
+  },
+  "metadata": {
+    "description": "Custom Claude Code plugins",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "zig-lsp",
+      "source": "./plugins/zig-lsp",
+      "description": "Zig Language Server Protocol support for Claude Code"
+    }
+  ]
+}
